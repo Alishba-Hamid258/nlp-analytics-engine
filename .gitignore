@@ -1,0 +1,23 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Large model artifacts & training outputs
+models/absa_model/
+results/
+logs/
+
+# Temporary and OS files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
